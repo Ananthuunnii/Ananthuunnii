@@ -3,22 +3,22 @@
   <text x="25" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Most Used Languages</text>
   <text x="25" y="89" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">C#</text>
   <rect x="130" y="78" width="280" height="14" rx="7" fill="#2a2c3d"/>
-  <rect x="130" y="78" width="118.4" height="14" rx="7" fill="#178600"/>
-  <text x="424" y="89" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">42.3%</text>
+  <rect x="130" y="78" width="120.0" height="14" rx="7" fill="#178600"/>
+  <text x="424" y="89" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">42.9%</text>
   <text x="25" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">JavaScript</text>
   <rect x="130" y="112" width="280" height="14" rx="7" fill="#2a2c3d"/>
-  <rect x="130" y="112" width="73.2" height="14" rx="7" fill="#f1e05a"/>
-  <text x="424" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">26.1%</text>
+  <rect x="130" y="112" width="72.5" height="14" rx="7" fill="#f1e05a"/>
+  <text x="424" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">25.9%</text>
   <text x="25" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">TypeScript</text>
   <rect x="130" y="146" width="280" height="14" rx="7" fill="#2a2c3d"/>
-  <rect x="130" y="146" width="65.8" height="14" rx="7" fill="#3178c6"/>
-  <text x="424" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">23.5%</text>
+  <rect x="130" y="146" width="65.1" height="14" rx="7" fill="#3178c6"/>
+  <text x="424" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">23.2%</text>
   <text x="25" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">HTML</text>
   <rect x="130" y="180" width="280" height="14" rx="7" fill="#2a2c3d"/>
-  <rect x="130" y="180" width="20.3" height="14" rx="7" fill="#e34c26"/>
+  <rect x="130" y="180" width="20.0" height="14" rx="7" fill="#e34c26"/>
   <text x="424" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">7.2%</text>
   <text x="25" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">TSQL</text>
   <rect x="130" y="214" width="280" height="14" rx="7" fill="#2a2c3d"/>
   <rect x="130" y="214" width="4.0" height="14" rx="7" fill="#e38c00"/>
-  <text x="424" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">0.9%</text>
+  <text x="424" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c0caf5">0.8%</text>
 </svg>
