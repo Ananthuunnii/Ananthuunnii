@@ -30,6 +30,8 @@
   <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/csharp-original.svg" height="40" alt="csharp logo" />
   <img width="12" />
   <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo" />
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/NET core.svg" height="40" alt="microsoftsqlserver logo" />
 </div>
 
 <h2 align="left">📊 My Coding Stack and Progress</h2>
