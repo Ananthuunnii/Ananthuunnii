@@ -45,7 +45,8 @@
   &nbsp;&nbsp;
   <img src="./generated/streak.svg" width="300" height="120" alt="streak stats" />
 </p>
-
+<!--
 <p align="center">
   <img src="./generated/contributions.svg" width="700" alt="daily contributions" />
 </p>
+-->
