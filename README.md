@@ -25,7 +25,11 @@
   <img width="12" />
   <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/javascript-original.svg" height="40" alt="javascript logo" />
   <img width="12" />
-  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/typescript-original.svg" height="40" alt="javascript logo" />
+  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/typescript-original.svg" height="40" alt="typescript logo" />
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/csharp-original.svg" height="40" alt="csharp logo" />
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo" />
 </div>
 
 <h2 align="left">📊 My Coding Stack and Progress</h2>
