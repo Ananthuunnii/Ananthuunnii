@@ -31,7 +31,9 @@
   <img width="12" />
   <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo" />
   <img width="12" />
-  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/NET core.svg" height="40" alt="microsoftsqlserver logo" />
+  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/NET core.svg" height="40" alt="NETcore logo" />
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/Ananthuunnii/Ananthuunnii/main/img/azure-original.svg.svg" height="40" alt="azure-original logo" />
 </div>
 
 <h2 align="left">📊 My Coding Stack and Progress</h2>
